@@ -1,0 +1,11 @@
+*.exe
+*.app/
+*.zip
+*.log
+*.out
+.DS_Store
+baseline.json
+record-*.json
+Local State
+Preferences
+dist/
